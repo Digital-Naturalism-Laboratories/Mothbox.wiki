@@ -1,4 +1,5 @@
-# Box bottom connector 
+# Externals
+## Box bottom connector 
 
 Peel protective plastic of box connectors 
 ![1000056124](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/2eb399fb-99c9-4c32-9592-3107cd90a916)
@@ -8,29 +9,23 @@ Add ¼ socket t nut between layers D and C
 ![1000056118](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/759bc300-568c-444c-acf5-c9078ed29a04)
 ![1000056119](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/93f8549b-c75b-4a8b-9632-10112371bde3)
 
-
-
-
 Stack box connectors A-F (use zip tie to line up)
+![1000056126](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/65fb41ad-23f9-4ae0-8d5d-84374c35beee)
+
 
 Add side flanges (face them towards flat side of layers a-f)
+![1000056128](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c370bc74-9b08-48a6-b039-0d4cb1621984)
+
 
 Secure sides with ¼ bolt + nut (loosely is fine)
-
+![1000056082](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/68d93a1f-a599-49e1-9336-8ca7d610ff7b)
 
 (Optional) attach tripod shoe
+![1000056132](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/4c48e2a6-cc34-489f-915b-352f51355e2b)
 
 
+# Internals 
 
-Raspberry pi assembly
-
-
-
+## Raspberry pi assembly
 
 
-
-
-![1000056128 | height = 10px](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/490111b9-a45f-465d-9c18-9377580cd272 )
-This will guide you through assembling the Mothbox
-
-![1000056124](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/44725e56-e125-4a9b-80c4-b0007527c118)
