@@ -92,6 +92,12 @@ Now you are all done with the main electronic core of the moth box
 
 ### Camera Chassis 
 
+Get your 4 somewhat circular shaped laser cut pieces for the camera chassis. Also get 2 m2 bolts and nuts.
 
+
+Stack them up from small to large. The last piece is the part with the largest open hole the entire camera can fit in. Use a thin zip tie to hold the plastic pieces together.
+
+
+Set the camera into the chassis. Connect it with two bolts you can use 4 bolts, but i find it unnecessary overkill.
 
 
