@@ -42,5 +42,33 @@ Insert the end of the camera cable into the port. It should slide all the way in
 Slide the black plastic thing firmly back down with your fingernail
 ![1000056148](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/56b78bb4-70e2-475b-acb8-c95807ab46bb)
 
+### Pijuice 
+Next, get your Pijuice and a screwdriver and the laser cut Pi-Buck connector
+![1000056157](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/8749efc2-be7e-4e8a-aaa1-ed3daa05d766)
+
+First you are going to remove one of the legs from the Pijuice. This is the leg that can kind of get in the way of the camera cable.
+
+![1000056158](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/810e3615-78e1-4eee-b0ce-03e5c101fec1)
+
+Next you need to gently slide the Pijuice onto the raspberry pi. You will bend the camera cable a bit while doing this, that's ok. We will try to put minimal pressure on it.
+![1000056159](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a11b3988-5ab7-41d2-807b-05f54aed3eaf)
+![1000056161](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/2e5d13e5-d0e9-4248-b3f6-f76930472231)
+![1000056160](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/08a640d0-fb98-4707-bdf7-c44b1cbc2490)
+
+Next take the Pi-buck connector and get ready to attach it to the pi. The correct orientation of the pi-buck connector is shown in the picture and makes it look like some kind of futuristic letter "R"
+![1000056162](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a78e1732-5c37-464f-bdd3-fb7f279fb7aa)
+
+The pi sits on it like this so that three holes are sticking out from the sides.
+![1000056163](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/3d28174e-3e38-44c2-8285-d2c38e788649)
+
+Now take the long plastic screw you took from the removed leg and gently screw it into the leg on the side of the pi where the camera cable is. Don't screw it in all the way just until it grips the leg, and this will help protect the camera cable and give it a little space.
+![1000056165](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/e64efc62-302e-4b7d-9408-13d16ebfd9e3)
+![1000056166](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/4e76a416-b8da-42cb-a730-39a347928e76)
+
+Now take out two (2) extra m2.5 bolts and screw in the other two legs of the pi to the connector
+
+
+
+
 
 
