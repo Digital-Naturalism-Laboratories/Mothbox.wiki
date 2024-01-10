@@ -28,4 +28,19 @@ Secure sides with ¼ bolt + nut (loosely is fine)
 
 ## Raspberry pi assembly
 
+Get camera and raspberry pi together
+![1000056143](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/630ee859-752f-48d8-8a2e-7013723fcb3f)
+![1000056145](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/08ba1ea5-8ed9-4290-b647-7605a7c4e23a)
+
+Lift the black plastic thing on the camera port
+
+![1000056146](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/282670c7-c06d-4165-8716-23ef06b99195)
+
+Insert the end of the camera cable into the port. It should slide all the way in firmly. The blue side of the end of the cable should face the USB ports. The side with silver metal lines should face the back of the raspberry pie towards the side where the SD card is.
+![1000056147](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/357200d7-531d-48e8-859a-a170e436b171)
+![1000056149](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c9457eac-9c4f-4777-a712-c8e606ec5cb5)
+Slide the black plastic thing firmly back down with your fingernail
+![1000056148](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/56b78bb4-70e2-475b-acb8-c95807ab46bb)
+
+
 
