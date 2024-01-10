@@ -104,9 +104,16 @@ Set the camera into the chassis. Connect it with two bolts you can use 4 bolts, 
 ![1000056262](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/376f3f20-b51e-4b6a-8d76-eeb04e10b5c7)
 ![1000056260](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9968feaf-c55a-43d6-8095-8987a442d132)
 
-
 ![1000056263](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/ce80deae-b5ec-49df-bbdd-8aca3cad4f77)
 
+## Main Board
+Now We will attach the camera and the pi assembly to the main board of the moth box.
+You need: 4 bolts that you previously removed from the buck converter. You should also get a couple zip ties.
+![1000056266](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/7850cb4f-8461-40b7-978e-9e6334ef44ab)
+
+There are many holes in the main board so it can be confusing which exact ones to connect the pi assembly to. To help out, there are tiny indicator holes next to the four holes to connect to the buck converter at the bottom of the pi assembly.
+![1000056282](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/cead827e-18e2-4d7e-970a-24e2b4b1e725)
+![1000056269](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/2e439838-7a7f-4edc-b02a-4464432fb135)
 
 
 
