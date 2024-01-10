@@ -67,7 +67,30 @@ Now take the long plastic screw you took from the removed leg and gently screw i
 
 Now take out two (2) extra m2.5 bolts and screw in the other two legs of the pi to the connector
 
+![1000056173](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/04b208cb-ed3e-4101-bb04-e2000ef082b8)
 
+Get your buck converter. Unscrew all 8 screws to detach the plastic from each side of the buck converter. Make sure to leave the metal feet on. Keep the screws handy.
+
+![1000056175](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c1d6a4c8-d31c-44d1-95b4-c114ba4cc4cd)
+
+Arrange the pi-buck connector so it sits on top of the buck converter in this orientation. Screw the three screws into the exposed holes to connect the buck converter.
+![1000056180](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/bfdd3985-82be-48e8-9b39-6a5c6ab10d29)
+
+Finally we need to attach the relay hat. Unscrew this corner screw connecting the pi juice to the pi.
+![1000056187](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9d228863-db11-4509-8ae0-e026e345c9ef)
+
+Get a m2.5 2cm long bolt. Also get the plastic spacer that you removed from the Pijuice near the camera cable.
+Slide the bolt through the corner of the relay hat and screw on the plastic spacer halfway up the bolt.
+Attach the pins of the relay hat by sliding on the hat. Once it's firmly connected you can tighten down the bolt in this corner to connect all the hats.
+![1000056189](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/3a667aab-8be6-4def-a826-c438d3a81630)
+
+This is not that structurally important of a connection. You don't need to make it very tight.
+
+Now you are all done with the main electronic core of the moth box
+![1000056192](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/566e3e37-811b-43ba-a164-3da45e4b5624)
+
+
+### Camera Chassis 
 
 
 
