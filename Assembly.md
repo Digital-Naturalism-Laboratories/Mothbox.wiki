@@ -4,7 +4,7 @@
 Peel protective plastic of box connectors 
 ![1000056124](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/2eb399fb-99c9-4c32-9592-3107cd90a916)
 
-Add ¼ socket t nut between layers D and C
+Add ¼ socket Tee nut between layers D and C
 ![1000056120](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/397c3a9f-e466-47bd-a7eb-b90b26fed4a4)
 ![1000056118](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/759bc300-568c-444c-acf5-c9078ed29a04)
 ![1000056119](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/93f8549b-c75b-4a8b-9632-10112371bde3)
@@ -114,6 +114,11 @@ You need: 4 bolts that you previously removed from the buck converter. You shoul
 There are many holes in the main board so it can be confusing which exact ones to connect the pi assembly to. To help out, there are tiny indicator holes next to the four holes to connect to the buck converter at the bottom of the pi assembly.
 ![1000056282](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/cead827e-18e2-4d7e-970a-24e2b4b1e725)
 ![1000056269](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/2e439838-7a7f-4edc-b02a-4464432fb135)
+
+Set the pie assembly such that all the USB ports faced towards the middle of the device. Use the four screws to attach it.
+![1000056275](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/21575064-262a-4b68-9d7b-cb1bde34f7bc)
+![1000056274](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0271a016-97f0-4dae-9b27-7fd5c01a3a44)
+![1000056271](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9cd5942d-34f3-4256-978e-ca88dd17deaf)
 
 
 
