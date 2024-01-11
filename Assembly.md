@@ -142,6 +142,14 @@ Screw the three screws back into attach them to the battery. Note that the switc
 
 ## Prepare Ring Lights
 
+(Still need)
+
+Turn the knob all the way clockwise. This sets it to max output.
+![1000056403](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/bc534f8f-360b-4670-86d7-2f3b3631d566)
+Next pull the plastic knob straight off  this will prevent it from rotating later. If you are worried about it potentially rotating on its own you could also add a little bit of super glue to this potentiometer's metal knob to keep it in place, but this should be unnecessary.
+![1000056404](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a4d0ecd4-40cb-4c70-9d0f-cb458fe8fcbd)
+
+
 (Still need documenting!)
 
 ## Attach Ring Lights
