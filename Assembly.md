@@ -139,3 +139,34 @@ Unscrew three screws from the back of the battery. (There's no need to take all 
 Screw the three screws back into attach them to the battery. Note that the switch side of the battery faces towards the two ends with tapered corners.
 ![1000056237](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/03f8a1d7-e879-4a5e-bada-c4eb22e68b4f)
 ![1000056238](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9d93595c-f805-4d36-91ca-772252137e7b)
+
+## Prepare Ring Lights
+
+(Still need documenting!)
+
+## Attach Ring Lights
+
+First attach the light to the right side of the camera. Make sure that the wiring coming from the light passes easily through the little hole in the lower right side if you are looking face on at the moth box front.
+![1000056385](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0abbe86b-06d8-4b3f-82cb-292cff9b977b)
+![1000056388](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/7ce6cd94-8ded-470d-9659-dd9c1a540ddd)
+
+Three zip ties positioned as shown here should hold the ring light quite securely in place.
+![1000056389](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/f1343acb-f915-41c4-ac0f-4d4299382dde)
+
+Now let's add the left ring light. 
+Its wires should come out it's top side where there is empty space in rhe acrylic sheet.
+![1000056392](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/49763b1c-f6ae-4802-8b63-fe69c346ad41)
+You can add two zip ties to connect it to the camera chassis and the main board. That's the bare minimum to hold it securely.
+![1000056390](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/72f79a6c-716a-4088-89e1-d39bff9fa2ac)
+
+ If you want it to be a bit more secure you can add another zip tie to the left hand corner.
+![1000056397](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/bac3afa5-ee4f-4465-a8cf-7fbe905ebfe2)
+
+Finally you can snip the ends off all of the zip ties.
+![1000056394](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/37c74ab7-2f67-4879-844a-1488b7112a14)
+
+ Make sure to note that when you are adding all these zip ties that none of the heads are sticking up above the lights or the highest point of the camera chassis.
+![1000056396](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/1c13875a-3b6f-4968-b88f-ea71f5e439ce)
+
+## Wiring
+We need to make all of the electrical connections now.
