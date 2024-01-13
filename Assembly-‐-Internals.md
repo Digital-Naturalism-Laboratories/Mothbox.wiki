@@ -133,12 +133,13 @@ There are many holes in the main board so it can be confusing which exact ones t
 ![1000056282](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/cead827e-18e2-4d7e-970a-24e2b4b1e725)
 ![1000056269](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/2e439838-7a7f-4edc-b02a-4464432fb135)
 
-Set the pie assembly such that all the USB ports faced towards the middle of the device. Use the four screws to attach it.
+Set the pi assembly such that all the USB ports faced towards the middle of the device. Use the four screws to attach it.
 ![1000056275](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/21575064-262a-4b68-9d7b-cb1bde34f7bc)
 ![1000056274](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0271a016-97f0-4dae-9b27-7fd5c01a3a44)
 ![1000056271](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9cd5942d-34f3-4256-978e-ca88dd17deaf)
 
-
+Note that sometimes it seems like the screws from the buck converter screw in but not all the way and are a little bit loose. In those cases you might want to add a washer between the bolt and the acrylic to hold everything more tightly together.
+![1000056747](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/66e123ef-d0bf-4f19-b2f5-a6e35c949cc2)
 
 
 # Photography Lights 
@@ -192,6 +193,16 @@ Some of the knobs might be secured with a bit of glue. It's ok you can yank it s
 ![1000056734](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/443bcc27-dad3-464b-9277-d4eebe7c84d7)
 
 ## Attach Ring Lights to Main Board
+Now we will use zip ties to connect the camera module and the ring lights to the main board.
+
+
+
+
+
+
+
+
+
 
 
 
