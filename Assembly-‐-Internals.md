@@ -94,11 +94,15 @@ Get your buck converter. Unscrew all 8 screws to detach the plastic from each si
 ![1000056664](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/00e72e5a-7210-409c-be53-1651c26322b1)
 
 Arrange the pi-buck connector so it sits on top of the buck converter in this orientation. Screw the original three (M3 - sized) screws into the exposed holes to connect the buck converter.
-![1000056180](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/bfdd3985-82be-48e8-9b39-6a5c6ab10d29)
+![1000056666](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/86ccae62-67b3-4e6f-8d0e-28c0cf75110d)
 
-Fin
-Now you are all done with the main electronic core of the moth box
-![1000056192](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/566e3e37-811b-43ba-a164-3da45e4b5624)
+
+Now you are all done with the main electronic core of the moth box! Congrats!
+
+Make sure to check the orientation of all your parts. 
+All the USB A ports should face the same direction on the buck converter and the raspberry Pi.
+![1000056667](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/1d953cea-34fc-4827-9598-ed5ad7f7528c)
+![1000056669](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/360537e3-2f61-4989-873c-e053264d73c0)
 
 
 ### Camera Chassis 
