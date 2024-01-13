@@ -140,15 +140,6 @@ Set the pie assembly such that all the USB ports faced towards the middle of the
 
 
 
-## Battery Holder
-Get the battery and the battery holder piece of plastic. 
-![1000056232](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/ff9c325e-8a9b-47de-a2a9-8e050b41b8e8)
-
-Unscrew three screws from the back of the battery. (There's no need to take all six screws out)
-![1000056235](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/f783d360-1ffb-4179-bfe1-e3f9b6d64c21)
-Screw the three screws back into attach them to the battery. Note that the switch side of the battery faces towards the two ends with tapered corners.
-![1000056237](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/03f8a1d7-e879-4a5e-bada-c4eb22e68b4f)
-![1000056238](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9d93595c-f805-4d36-91ca-772252137e7b)
 
 # Photography Lights 
 ## Prepare Ring Lights
@@ -240,3 +231,14 @@ Finally you can snip the ends off all of the zip ties.
 
 ## Wiring
 We need to make all of the electrical connections now.
+
+
+## Battery Holder
+Get the battery and the battery holder piece of plastic. 
+![1000056232](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/ff9c325e-8a9b-47de-a2a9-8e050b41b8e8)
+
+Unscrew three screws from the back of the battery. (There's no need to take all six screws out)
+![1000056235](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/f783d360-1ffb-4179-bfe1-e3f9b6d64c21)
+Screw the three screws back into attach them to the battery. Note that the switch side of the battery faces towards the two ends with tapered corners.
+![1000056237](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/03f8a1d7-e879-4a5e-bada-c4eb22e68b4f)
+![1000056238](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9d93595c-f805-4d36-91ca-772252137e7b)
