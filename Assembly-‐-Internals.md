@@ -166,9 +166,9 @@ Unfortunately found out that these ring lights come in two slightly different fo
 To take apart these ring lights first you need to find the hidden screw. The screw is located underneath the sticker on the front.
 
 Peel back the sticker and then unscrew the screw.
-
-![1000056718](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/963e40c8-400c-4083-8016-82dec3c50f6b)
 ![1000056715](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/41fb74be-5ddd-4345-8320-5fc0087d1eee)
+![1000056718](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/963e40c8-400c-4083-8016-82dec3c50f6b)
+
 
 The front cover of the ring light should easily pop off now.
 ![1000056721](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/6e5529c9-5f16-4233-8026-f26ae4776633)
