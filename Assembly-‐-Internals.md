@@ -1,4 +1,4 @@
-## Prep the Pijuice + Relay Board
+# Prep the Pijuice + Relay Board
 
 Get your pi juice and relay board together. We need to remove one of the plastic support legs from the pi juice (because it will be blocking the camera cable in later steps). 
 
@@ -43,8 +43,8 @@ Slide them down until they are snug.
 ![1000056619](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/26a01266-c4e0-487a-9e46-ec21486b26be)
 
 
-## Raspberry pi assembly
-
+# Raspberry pi assembly
+# Pi + Camera 
 Get camera and raspberry pi together
 ![1000056143](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/630ee859-752f-48d8-8a2e-7013723fcb3f)
 ![1000056145](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/08ba1ea5-8ed9-4290-b647-7605a7c4e23a)
@@ -59,12 +59,12 @@ Insert the end of the camera cable into the port. It should slide all the way in
 Slide the black plastic thing firmly back down with your fingernail
 ![1000056148](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/56b78bb4-70e2-475b-acb8-c95807ab46bb)
 
-### Pijuice + Relay attachment 
-Next, get your Pijuice and a screwdriver and the laser cut Pi-Buck connector
-![1000056157](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/8749efc2-be7e-4e8a-aaa1-ed3daa05d766)
+### connect the Pijuice + Relay to the Pi 
+Next, get your Pijuice+ relay stack along with a screwdriver and the laser cut Pi-Buck connector (it looks like a futuristic letter "R")
+![1000056646](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/34e84161-54fe-42f0-a502-30cae60f6ec2)
 
 
-Next you need to gently slide the Pijuice onto the raspberry pi. Make sure the camera cable is gently folded over the USB ports of the Raspberry pi. You will bend the camera cable a bit while doing this, that's ok. We will try to put minimal pressure on it. The camera cable will be bent at almost a 90° angle but it has some support structures at that bend that should make it okay.
+you need to gently slide the Pijuice onto the raspberry pi. Make sure the camera cable is gently folded over the USB ports of the Raspberry pi. You will bend the camera cable a bit while doing this, that's ok. We will try to put minimal pressure on it. The camera cable will be bent at almost a 90° angle but it has some support structures at that bend that should make it okay.
 ![1000056159](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a11b3988-5ab7-41d2-807b-05f54aed3eaf)
 ![1000056161](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/2e5d13e5-d0e9-4248-b3f6-f76930472231)
 ![1000056160](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/08a640d0-fb98-4707-bdf7-c44b1cbc2490)
