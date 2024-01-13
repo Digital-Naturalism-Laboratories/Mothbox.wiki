@@ -52,6 +52,10 @@ You don't need to drill all the way through at this point just make a reference 
 ![1000056697](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/26a4a96c-9789-4bb4-8cac-0a9ebcfa0e9a)
 Next, drill all the way through both of these areas that you have marked.
 
+![1000056763](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/3163603f-b1fc-4ef3-a04f-c41181e6b975)
+![1000056764](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/31294baf-8da8-4c7a-acdd-68f36fa7fa2a)
+
+
 ## drill front lens hole
 These boxes our manufactured with a little dot directly in the center of the back of the box. 
 You can use this. As a reference to drill a small pilot hole. When drilling this side of the box for the lens make sure to always use a light pressure as you don't want to press too hard and crack the box. 
