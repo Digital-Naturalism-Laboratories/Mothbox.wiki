@@ -64,28 +64,34 @@ Next, get your Pijuice+ relay stack along with a screwdriver and the laser cut P
 ![1000056646](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/34e84161-54fe-42f0-a502-30cae60f6ec2)
 
 
-you need to gently slide the Pijuice onto the raspberry pi. Make sure the camera cable is gently folded over the USB ports of the Raspberry pi. You will bend the camera cable a bit while doing this, that's ok. We will try to put minimal pressure on it. The camera cable will be bent at almost a 90° angle but it has some support structures at that bend that should make it okay.
-![1000056159](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a11b3988-5ab7-41d2-807b-05f54aed3eaf)
-![1000056161](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/2e5d13e5-d0e9-4248-b3f6-f76930472231)
-![1000056160](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/08a640d0-fb98-4707-bdf7-c44b1cbc2490)
+you need to gently slide the Pijuice onto the raspberry pi. Make sure the camera cable is gently folded over the USB ports of the Raspberry pi. 
+![1000056648](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/7d7b67e0-278d-44d8-af1b-2f32b1d52c68)
+![1000056647](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/1c6043ff-88f4-4624-96ec-5ce00d95b518)
+
+You will bend the camera cable a bit while doing this, that's ok. We will try to put minimal pressure on it. The camera cable will be bent at almost a 90° angle but it has some support structures at that bend that should make it okay.
+
+![1000056651](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/3552a341-dd98-415e-8c36-4eda7c8c8cac)
+
 
 Next take the Pi-buck connector and get ready to attach it to the pi. The correct orientation of the pi-buck connector is shown in the picture and makes it look like some kind of futuristic letter "R"
-![1000056162](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a78e1732-5c37-464f-bdd3-fb7f279fb7aa)
+![1000056653](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/ae5afea2-1a6a-4f88-a538-e72f3e657e96)
 
 The pi sits on it like this so that three holes are sticking out from the sides.
-![1000056163](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/3d28174e-3e38-44c2-8285-d2c38e788649)
+![1000056654](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/b31c7384-2b04-408f-b144-48b58c50b49c)
 
-Now take the long plastic screw you took from the removed leg and gently screw it into the leg on the side of the pi where the camera cable is. Don't screw it in all the way just until it grips the leg, and this will help protect the camera cable and give it a little space.
-![1000056165](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/e64efc62-302e-4b7d-9408-13d16ebfd9e3)
-![1000056166](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/4e76a416-b8da-42cb-a730-39a347928e76)
+Now take the long plastic screw you took from the removed leg and gently screw it into the leg on the side of the pi where the camera cable is. Don't screw it in all the way in.  just screw it until it grips the leg, and this will help protect the camera cable and give it a little space.
+![1000056660](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a75aed61-56a2-4924-930c-4d17a584c06a)
+![1000056657](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/cce2510f-1eda-4536-a1e3-c22eca0e6a82)
 
 Now take out two (2) extra m2.5 bolts and screw in the other two legs of the pi to the connector
 
-![1000056173](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/04b208cb-ed3e-4101-bb04-e2000ef082b8)
+![1000056662](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c5d91515-cede-42d6-8658-ccc3546b65d9)
+![1000056661](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/48b22cb6-5f40-4463-883f-2dd352654b3a)
+
+## Buck converter connection 
 
 Get your buck converter. Unscrew all 8 screws to detach the plastic from each side of the buck converter. Make sure to leave the metal feet on. Keep the screws handy.
-
-![1000056175](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c1d6a4c8-d31c-44d1-95b4-c114ba4cc4cd)
+![1000056664](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/00e72e5a-7210-409c-be53-1651c26322b1)
 
 Arrange the pi-buck connector so it sits on top of the buck converter in this orientation. Screw the original three (M3 - sized) screws into the exposed holes to connect the buck converter.
 ![1000056180](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/bfdd3985-82be-48e8-9b39-6a5c6ab10d29)
