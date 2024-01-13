@@ -87,7 +87,7 @@ Get your buck converter. Unscrew all 8 screws to detach the plastic from each si
 
 ![1000056175](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c1d6a4c8-d31c-44d1-95b4-c114ba4cc4cd)
 
-Arrange the pi-buck connector so it sits on top of the buck converter in this orientation. Screw the three screws into the exposed holes to connect the buck converter.
+Arrange the pi-buck connector so it sits on top of the buck converter in this orientation. Screw the original three (M3 - sized) screws into the exposed holes to connect the buck converter.
 ![1000056180](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/bfdd3985-82be-48e8-9b39-6a5c6ab10d29)
 
 Finally we need to attach the relay hat. Unscrew this corner screw connecting the pi juice to the pi.
