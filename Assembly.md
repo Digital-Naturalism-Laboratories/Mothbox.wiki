@@ -34,6 +34,51 @@ Secure sides with ¼ bolt + nut (loosely is fine)
 
 # Internals 
 
+## Prep the Pijuice + Relay Board
+
+Get your pi juice and relay board together. We need to remove one of the plastic support legs from the pi juice (because it will be blocking the camera cable in later steps). 
+
+![1000056609](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/06d6f092-8fc8-4b43-9117-26d303e5994e)
+Unscrew this corner leg.
+![1000056610](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/dad53d3d-f7d3-4a2d-bf35-c12cd2e9a6ae)
+
+With these plastic screws you can even use your fingers to hold on to the cylinder and unscrew them by hand. It can be gentler for the plastic screws. 
+
+![1000056634](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/8a928ec4-38d0-4df0-b400-30f84fb9a409)
+
+Save the long screw for later. 
+The cylinder we will use in the next step.
+
+The pi juices come from the factory with a small plastic protector in front of the battery.
+The pi juice will not work until this little plastic protector is removed.
+
+You can move the little plastic protector that was being held in by the leg you just removed. Then you can access this little plastic tab and pull it out.
+![1000056629](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9bb7fbed-9422-48aa-ae9b-3fe13fb690c2)
+![1000056632](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a607d258-0598-461a-a5f6-3378ddac6d80)
+![1000056627](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/48e93d8b-79c8-42d3-a5f0-6eaed1ff8d07)
+
+ Your pi juice is now connected to your battery, and things should function normally.
+![1000056625](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0b5ee35f-6ed2-49a9-a2ed-0a7aa5763b59)
+
+* Note that this little plastic protector on the pi juice may come loose or fall off. Ideally you will keep it pinned down and it will be held in place in the next step. But if for some reason you lose it it's not that big of a deal. 
+![1000056618](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/59f2c428-956f-40d9-ac92-00b6d157f6f1)
+![1000056612](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a4ed3d1c-ca24-4926-bc86-e92c789d8c4d) 
+
+
+Take your relay board and put a short M2.5 screw through this front corner (the plastic ones that came with the pi juice). Then screw the cylinder onto this screw.
+![1000056620](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/4050d5f0-f3f8-4743-9c92-c12ec098d8f2)
+![1000056621](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/5183c6b4-b4d9-4c34-8fba-a01394089229)
+
+
+Now you will take the relay board and slide its pin sockets onto the pins sticking out of the pi juice.
+
+Slide them down until they are snug.
+* Note that the sockets won't entirely cover the metal pins.
+![1000056624](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/e31b6422-c020-43f4-b9f1-1643ba26b49a)
+
+![1000056619](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/26a01266-c4e0-487a-9e46-ec21486b26be)
+
+
 ## Raspberry pi assembly
 
 Get camera and raspberry pi together
