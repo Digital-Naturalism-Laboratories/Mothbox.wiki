@@ -116,8 +116,11 @@ Stack them up from small to large. Use the arrows at the top to line them up all
 ![1000056256](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/cd3a7ef1-fced-4b62-930c-0b488c0f3307)
 
 Set the camera into the chassis. Connect it with two bolts you can use 4 bolts, but i find it unnecessary overkill. Note that I leave the white camera lens protector on the camera until the very end of the build. Just to help protect it from getting dirty or smudged while we are building.
-![1000056262](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/376f3f20-b51e-4b6a-8d76-eeb04e10b5c7)
+
 ![1000056260](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9968feaf-c55a-43d6-8095-8987a442d132)
+
+![1000056262](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/376f3f20-b51e-4b6a-8d76-eeb04e10b5c7)
+
 
 ![1000056263](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/ce80deae-b5ec-49df-bbdd-8aca3cad4f77)
 
