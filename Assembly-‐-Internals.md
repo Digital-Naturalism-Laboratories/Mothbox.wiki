@@ -1,6 +1,3 @@
-
-# Internals 
-
 ## Prep the Pijuice + Relay Board
 
 Get your pi juice and relay board together. We need to remove one of the plastic support legs from the pi juice (because it will be blocking the camera cable in later steps). 
