@@ -15,14 +15,14 @@ The cylinder we will use in the next step.
 
 The pi juices come from the factory with a small plastic protector in front of the battery.
 The pi juice will not work until this little plastic protector is removed.
-
+![1000056625](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0b5ee35f-6ed2-49a9-a2ed-0a7aa5763b59)
 You can move the little plastic protector that was being held in by the leg you just removed. Then you can access this little plastic tab and pull it out.
 ![1000056629](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9bb7fbed-9422-48aa-ae9b-3fe13fb690c2)
 ![1000056632](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a607d258-0598-461a-a5f6-3378ddac6d80)
-![1000056627](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/48e93d8b-79c8-42d3-a5f0-6eaed1ff8d07)
 
- Your pi juice is now connected to your battery, and things should function normally.
-![1000056625](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0b5ee35f-6ed2-49a9-a2ed-0a7aa5763b59)
+
+Your pi juice is now connected to your battery, and things should function normally.
+
 
 * Note that this little plastic protector on the pi juice may come loose or fall off. Ideally you will keep it pinned down and it will be held in place in the next step. But if for some reason you lose it it's not that big of a deal. 
 ![1000056618](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/59f2c428-956f-40d9-ac92-00b6d157f6f1)
