@@ -195,8 +195,36 @@ Some of the knobs might be secured with a bit of glue. It's ok you can yank it s
 ## Attach Ring Lights to Main Board
 Now we will use zip ties to connect the camera module and the ring lights to the main board.
 
+### Left ring light 
+Start with the ring light on your left when you are facing the camera. Make sure that the wires coming out the back side of the ring are towards the top where there is empty space on the main board.
+![1000056814](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/dd75dd98-f46f-4b21-bdca-4c441c075bd9)
+Add a zip tie in this corner that not only connects the ring light but also connects the camera module.
+Don't tighten the zip ties completely at this point. If you start by over tightening one it may yank everything out of arrangement and you won't be able to connect the others well. Put all zip ties in loosely first and then tighten all of them together once they are all in place.
 
+ Add a second one connecting the lower part of the camera module as well. * Note to make sure that the heads of the zip ties are not sticking above the level of the lights and our tucked inside when the zip tie is tight.
+![1000056810](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/41b9a5d7-a6d1-48d0-8e59-02cc95339099)
+Now add one more zip tie that secures the other side of this ring light. And then this side should be secure and complete. Give it a little wiggle to see if anything is loose and tighten it up.
+![1000056812](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/bc148b99-9c9e-4914-8b5d-c4ac0ba71cdf)
+### Right ring light
 
+On the right side, make sure that the ring light is oriented so that its wires that stick out the back pass through the little window at the bottom right corner.
+![1000056815](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/3cc3d452-b574-4f7a-96fb-b8ba9329d4a3)
+On this right ring light, first add a zip tie connecting the light to the camera module and the main board as indicated in this picture.
+![1000056817](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/de7b0650-82cc-4553-8091-b1a6d69706a5)
+Next add a zip tie to the opposite side of the ring light in its upper corner.
+![1000056819](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/b62a1b62-da58-4b25-8093-7d80faedf917)
+You can add more zip ties in the holes if you want, but at this point those two zip ties should be enough to hold the light firmly in place.
+![1000056821](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/41bfd4f7-c38c-44f3-8ecb-4f471cdcef5c)
+All of your ring light zip ties should be in place now and the camera module securely held down. Again at this point you can give things a little wiggle and tighten up all the zip ties if things are still a little bit loose.
+
+Make sure to note that when you are adding all these zip ties that none of the heads are sticking up above the lights or the highest point of the camera chassis. The main board is designed to rest snugly in the front of the box and the lens hole, if any of these zip tie heads are protruding it will cause the entire board to sit awkwardly and move the camera to an incorrect position.
+![1000056822](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/92c60d1e-fb20-4fee-a308-50673ad5cd12)
+![1000056824](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0af4edb1-78f7-47f2-96ce-29a381c02cb5)
+![1000056825](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a3f2cfb2-7156-496a-b532-d9f92e80aa6f)
+Finally you can snip the ends off all of the zip ties.
+![1000056826](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/b9aec958-7b2c-4568-b27d-5d312ffcd304)
+Now you are done attaching ring lights!
+![1000056827](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/f5607b01-1d8c-4771-b6f9-ebb3d46fc8a4)
 
 
 
