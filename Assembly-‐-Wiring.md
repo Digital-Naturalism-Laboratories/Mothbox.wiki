@@ -1,0 +1,1 @@
+Once all the parts of thr mothbox have been physically set into their correct places, it's time to electrically wire up the parts.
