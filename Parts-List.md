@@ -46,7 +46,10 @@ _Electronics_
 
 13. Battery : [Talentcell 12V Lithium ion Battery PB120B1](https://www.amazon.com/gp/aw/d/B07H8F5HYJ?psc=1&ref=ppx_pop_mob_b_asin_title)
 14. USB accessories
-    12. Old USB cables to slice apart 
+
+USB Micro Cable
+
+    12. Old USB cables to slice apart (we need a USB A plug)
     13. or these are useful and easier to build with than cutting your own USB cables
     14. [Female USB socket with Pigtails ](https://www.amazon.com/gp/product/B0BD756DQR/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1)
     15. [USB cable extender (Female USB port)](https://www.amazon.com/AmazonBasics-Extension-Cable-Male-Female/dp/B00NH136GE/ref=sr_1_1_ffob_sspa?crid=1HSHOAK18Q9AR&keywords=usb+cable+extender&qid=1683518620&sprefix=%2Caps%2C362&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFORDhWQUVBVFVMRlgmZW5jcnlwdGVkSWQ9QTAzNDA0NTIxQkZTU1dIREg5Q0RaJmVuY3J5cHRlZEFkSWQ9QTA5ODExMzkzU0lDVEVENVZWMjImd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
