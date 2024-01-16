@@ -44,7 +44,7 @@ _Electronics_
 <span style="text-decoration:underline;">Power and Connection</span>
 
 
-
+13. Battery : [Talentcell 12V Lithium ion Battery PB120B1](https://www.amazon.com/gp/aw/d/B07H8F5HYJ?psc=1&ref=ppx_pop_mob_b_asin_title)
 14. USB accessories
     12. Old USB cables to slice apart 
     13. or these are useful and easier to build with than cutting your own USB cables
