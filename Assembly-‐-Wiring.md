@@ -26,3 +26,16 @@ You need to snip several wires.
 
 ![1000056931](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/facdab09-399c-4c92-aa1e-413415f81b0f)
 
+## Connect 12V battery Wire
+Your buck converters came with a handy DC barrel jack wire that has two free wires sticking out of it. 
+Connect a 4-part lever nut to each wire:
+![PXL_20240114_174024928](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/7941131c-92c8-4fd9-a1b5-102590ce046d)
+
+You probably need to trim the wires on the DC barrel jack wire to make a better connection in the lever nut connectors
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/4da8e1e5-c9a3-40ed-9fd2-c21b3124895d)
+
+
+
+## Connect Buck Converter and Relays
+
+Take 
