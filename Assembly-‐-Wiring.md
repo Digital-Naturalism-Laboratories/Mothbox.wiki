@@ -41,4 +41,12 @@ It is helpful at this point to use markers to label the lever nuts BLACK or RED 
 
 ## Connect Buck Converter and Relays
 
-Take 
+Send one short BLACK wire from the lever nut to the - NEGATIVE side of the buck converter
+Take one short RED wire from the + positive side of the buck converter and send it to the closest hole in the closest relay.
+Make one short RED wire go from the middle hole of that same relay to the red wire lever nut
+
+These are the connections that let us programmatically turn on and off the buck converter
+
+![PXL_20240114_175339544](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/64efcf30-502a-4f25-a9d5-6e481d211378)
+
+
