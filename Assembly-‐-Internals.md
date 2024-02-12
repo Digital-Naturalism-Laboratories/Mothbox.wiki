@@ -268,8 +268,6 @@ Finally you can snip the ends off all of the zip ties.
  Make sure to note that when you are adding all these zip ties that none of the heads are sticking up above the lights or the highest point of the camera chassis.
 ![1000056396](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/1c13875a-3b6f-4968-b88f-ea71f5e439ce)
 
-## Wiring
-We need to make all of the electrical connections now.
 
 
 ## Battery Holder
