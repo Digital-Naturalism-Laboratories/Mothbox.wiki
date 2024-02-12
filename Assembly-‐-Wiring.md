@@ -34,6 +34,9 @@ Connect a 4-part lever nut to each wire:
 You probably need to trim the wires on the DC barrel jack wire to make a better connection in the lever nut connectors
 ![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/4da8e1e5-c9a3-40ed-9fd2-c21b3124895d)
 
+It is helpful at this point to use markers to label the lever nuts BLACK or RED to help minimize confusion when wiring!
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/49fdce7c-25a4-4cce-85a1-33299d2059f3)
+
 
 
 ## Connect Buck Converter and Relays
