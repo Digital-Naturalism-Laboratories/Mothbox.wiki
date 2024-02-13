@@ -1,0 +1,165 @@
+Most of the time you can just clone an image to an SD card of a mothbox, but if you want to code your own from scratch starting from a fresh install of a raspberry pi, follow these instructions
+
+(Follows a lot of my guide https://forum.arducam.com/t/full-walkthrough-setup-rpi4-take-64mp-photos-and-control-focus/4653  and the official https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/Quick-Start-Guide/#imx519hawkeye-64mp-cameras
+
+RPI legacy Bullseye 32bit os
+flash with
+
+mothbox01.local
+User: pi
+Pass: gimmemoths
+
+ssh pi@mothbox01.local
+
+gimmemoths
+
+sudo raspi-config
+
+interface options:
+
+vnc
+legacy camera
+i2c
+
+sudo nano /boot/config.txt
+
+uncomment 
+hdmi_force_hotplug=1
+
+change this line to
+dtoverlay=vc4-kms-v3d, cma-512
+
+
+
+CTRL+o
+[ENTER]
+CTRL+x
+
+sudo reboot
+
+open RealVNC
+
+mothbox01.local
+
+save passowrd
+
+
+open a cmd line
+
+
+enter the command
+cat /proc/meminfo
+and your CmaTotal: should say something like 524288 kB (if not, double check your /boot/config.txt was saved correctly and restart)
+
+CAMERA STUFF
+
+wget -O install_pivariety_pkgs.sh https://github.com/ArduCAM/Arducam-Pivariety-V4L2-Driver/releases/download/install_script/install_pivariety_pkgs.sh
+
+sudo chmod +x install_pivariety_pkgs.sh
+
+
+./install_pivariety_pkgs.sh -p libcamera_dev
+
+./install_pivariety_pkgs.sh -p libcamera_apps
+
+
+Step 5 Installing Picamera2 dependencies
+
+sudo apt install -y python3-kms++
+sudo apt install -y python3-pyqt5 python3-prctl libatlas-base-dev ffmpeg python3-pip
+sudo pip3 install numpy --upgrade
+sudo pip3 install picamera2 --upgrade
+
+Shut down the RPI and physically unplug it, and then start it back up again
+
+
+try a command like
+
+libcamera-hello --info-text "lens %lp" -t 0
+
+
+and you should see an image that gets focused
+(more libcamera commands https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/Libcamera-User-Guide/)
+https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/camera/libcamera_options_common.adoc
+
+save a full res autofocused image
+
+libcamera-still -t 5000 -n -o test64mp.jpg --width 9152 --height 6944
+
+try to save a full res manual focused image
+libcamera-still --lens-position 7.4 -n -o test64mp_7.4.jpg --width 9152 --height 6944
+
+Try to save a photo with locked down parameters
+libcamera-still --lens-position 7.4 -n  --width 9152 --height 6944 --awb cloudy --metering average --ev .5 -o test64mp_7.4_cloud_met_av_ev05.jpg
+
+
+save a photo with an extra RAW photo
+
+libcamera-still --lens-position 7.4 -n  --width 9152 --height 6944 --awb cloudy --metering average --ev .5 -o test64mp_7.4_cloud_met_av_ev05.jpg --raw
+
+
+
+
+PI Juice Software
+
+sudo apt-get install pijuice-gui
+
+(As of nov 2023 you have to run these lines to make work because of 64 bit things https://github.com/PiSupply/PiJuice/issues/1000#issuecomment-1676382133)
+$ sudo rm /usr/bin/pijuice_gui
+$ sudo ln -s  /usr/bin/pijuice_gui32 /usr/bin/pijuice_gui
+sudo rm /usr/bin/pijuice_cli
+sudo ln -s  /usr/bin/pijuice_gui32 /usr/bin/pijuice_cli
+
+
+sudo rm /usr/bin/pijuiceboot
+sudo ln -s  /usr/bin/pijuice_gui32 /usr/bin/pijuiceboot
+
+You need to go to pijuice GUI
+go to config
+set EEPROM to 0x52
+add dtoverlay=i2c-rtc,ds1307 to /boot/config.txt.
+
+(examples To add something to the startup service
+
+sudo nano /etc/rc.local
+
+and just before the line exit 0 add the following:
+python3 /home/pi/runandturnoff.py &
+
+)
+Pijuice api https://github.com/PiSupply/PiJuice/blob/master/Software/README.md
+Relay Hat Waveshare
+https://www.waveshare.com/wiki/RPi_Relay_Board
+
+sudo apt-get update
+sudo apt-get install python-pip
+sudo apt-get install python-dev
+sudo pip install RPi.GPIO
+
+wget https://files.waveshare.com/upload/0/0c/RPi_Relay_Board.zip
+unzip -o RPi_Relay_Board.zip -d ./RPi_Relay_Board
+sudo chmod 777 -R RPi_Relay_Board
+cd RPi_Relay_Board
+
+(Examples
+
+cd shell
+sudo ./Relay.sh CH1 ON
+sudo ./Relay.sh CH2 ON
+sudo ./Relay.sh CH3 OFF
+
+cd python
+sudo python Relay_Module.py
+)
+
+
+Low Power Things:
+/usr/bin/tvservice -o
+
+sudo ifconfig wlan0 up // might not kill power
+sudo ifconfig wlan0 down
+
+in
+/boot/config.txt 
+dtoverlay=disable-wifi
+dtoverlay=disable-bt
