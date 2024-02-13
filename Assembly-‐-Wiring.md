@@ -59,3 +59,57 @@ These are the connections that let us programmatically turn on and off the buck 
 ### Middle Relay
 
 
+# Connect external USB (Part 1)
+
+
+![PXL_20240116_024534509](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/f66b8b96-8332-4456-b3e3-e50b0e306a67)
+
+![PXL_20240116_024715697](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/7e491a14-2bd6-4e22-a0d0-3e4eb11e5eca)
+
+![PXL_20240116_024752498](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/aa87409e-8d5a-417d-adf1-8ed805fe0275)
+
+![PXL_20240116_024811136](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/e2bd0639-1641-452e-8f1e-457f65a8f506)
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/f308bc6c-0701-4330-8809-271080e11202)
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/1fda8107-9063-43e8-8d62-3776d89fbd4f)
+
+
+# Connect Battery
+
+Finally we make all the final connections by just plugging in the wires to the battery pack.
+
+The USB cable plugs into the pi juice. When the power is on, the pi juice should light up a blue LED that shows it is being charged.
+![PXL_20240116_025437777](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/3ac6cc03-7d09-486d-8ce5-c47c519e2cc5)
+
+next you can lock the battery into the main plate
+![PXL_20240116_025543815](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/14f2d2b7-6549-4436-96c1-42d546881189)
+
+Then you can plug the barrel jack into the OUT hole of the battery
+![PXL_20240116_025602775](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c5d762df-7470-425b-ba2e-f80fc18b4fba)
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/f66b33e7-2c85-4965-b0d1-5ac9f56a93d8)
+
+Slide the whole chassis into the clear box
+![PXL_20240116_030457694](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/1bc233b6-105d-455e-9c79-28049c609575)
+
+
+# Connect external USB (Part 2)
+
+get an old USB cable
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/5e8da6bb-c815-445e-9cf0-3d13658843a1)
+
+chop off the end
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/34d0147f-442b-4bb1-a1fd-18b96180c8b7)
+Strip the ends so they can connect to a lever nut later.
+Plug this end into the USB buck converter
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/a5920662-f25f-46a3-b052-0dad74e1ea2b)
+
+now you will connect this to the external USB socket
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/4fa944d0-a59a-43a5-81f1-cf3e7af22cbc)
+
+
+
+
+
+
