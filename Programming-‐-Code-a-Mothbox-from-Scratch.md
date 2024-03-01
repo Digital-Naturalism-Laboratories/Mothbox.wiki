@@ -186,7 +186,9 @@ sudo raspi-config
 enable VNC
 
 sudo nano /boot/config.txt
-
+[all]
+dtoverlay=vc4-kms-v3d,cma-512
+dtoverlay=arducam-64mp
 change this line to dtoverlay=vc4-kms-v3d, cma-512
 
 CTRL+o [ENTER] CTRL+x
