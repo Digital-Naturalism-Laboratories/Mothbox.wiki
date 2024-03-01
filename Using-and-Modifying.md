@@ -17,6 +17,7 @@ You can tweak many of the values of the photos you take like a normal manual cam
 
 Inside the MOTHBOX folder o the desktop, you will find a script called, "TakePhoto.py"
 If you open this script in an editor, and scoll down, you will find the line that actually sets the camera controls.
+
 `picam2.set_controls({"AnalogueGain": 2.0,"AeEnable": False,"AwbEnable": False,"AwbMode": controls.AwbModeEnum.Tungsten, "ExposureTime": 9000,"LensPosition": 7.6})`
 
 Tweak these values to change things like exposure time, gain, and focus (lensposition)
