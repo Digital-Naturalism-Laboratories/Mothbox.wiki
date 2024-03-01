@@ -13,8 +13,16 @@ Because the Pijuice is connected, you cannot simply turn the Pi of the mothbox o
 - Hold it for more than 20 seconds to turn OFF
 
 # Modifying Camera Settings
-You can simply tweak many of the values of the photos you take 
+You can tweak many of the values of the photos you take like a normal manual camera.
 
+Inside the MOTHBOX folder o the desktop, you will find a script called, "TakePhoto.py"
+If you open this script in an editor, and scoll down, you will find the line that actually sets the camera controls.
+picam2.set_controls({"AnalogueGain": 2.0,"AeEnable": False,"AwbEnable": False,"AwbMode": controls.AwbModeEnum.Tungsten, "ExposureTime": 9000,"LensPosition": 7.6})
+
+Tweak these values to change things like exposure time, gain, and focus (lensposition)
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c745b4ff-5e3e-47ad-93fe-50a0a836e1fb)
+
+Then you can always run these scripts by pressing the big "Run" button in Thonny to test them out!
 
 
 # Modifying Wakeup Times
