@@ -1,6 +1,16 @@
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/3c3f5af1-1dd6-48a5-93f2-66eda1614f09)
+The current basic mothbox image loads up a Raspberry pi instance. If you are logged into it (via the standard 
+User: pi
+Pass: gimmemoths
+
+you will see a normal pi operating system desktop with a cool moth background. There is one folder on the desktop called "Mothbox" with everything you need inside it. There are scripts and picture storage and logs that get recorded when the mothbox automatically runs the scripts.
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/84df58d6-3092-477c-ada5-8808b75e384d)
+
 # Turning the Mothbox on and Off
-Because 
-#Modifying Camera Settings
+Because the Pijuice is connected, you cannot simply turn the Pi of the mothbox on and off by just removing power. 
+
+# Modifying Camera Settings
 You can simply tweak many of the values of the photos you take 
 
 
