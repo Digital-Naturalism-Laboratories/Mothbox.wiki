@@ -2,7 +2,7 @@ Most of the time you can just clone an image to an SD card of a mothbox, but if 
 
 (Follows a lot of my guide https://forum.arducam.com/t/full-walkthrough-setup-rpi4-take-64mp-photos-and-control-focus/4653  and the official https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/Quick-Start-Guide/#imx519hawkeye-64mp-cameras
 
-RPI legacy Bullseye 32bit os
+# RPI legacy Bullseye 32bit os
 flash with
 
 mothbox01.local
@@ -163,3 +163,65 @@ in
 /boot/config.txt 
 dtoverlay=disable-wifi
 dtoverlay=disable-bt
+
+# RPI OS Bookworm 64 bit - 01/03/2024
+mothbox01.local User: pi Pass: gimmemoths
+
+ssh pi@mothbox01.local
+type yes
+
+gimmemoths
+
+sudo raspi-config
+
+interface options:
+advanced options
+A6 Wayland 
+enable x11
+
+exit
+sudo reboot
+
+sudo raspi-config
+enable VNC
+
+sudo nano /boot/config.txt
+
+change this line to dtoverlay=vc4-kms-v3d, cma-512
+
+CTRL+o [ENTER] CTRL+x
+sudo reboot
+
+## VNC interface
+open RealVNC
+
+mothbox01.local
+
+save password
+
+
+open a cmd line
+
+enter the command 
+cat /proc/meminfo
+
+ and your CmaTotal: should say something like 524288 kB (if not, double check your /boot/config.txt was saved correctly and restart)
+
+CAMERA STUFF
+
+wget -O install_pivariety_pkgs.sh https://github.com/ArduCAM/Arducam-Pivariety-V4L2-Driver/releases/download/install_script/install_pivariety_pkgs.sh
+
+sudo chmod +x install_pivariety_pkgs.sh
+
+./install_pivariety_pkgs.sh -p libcamera_dev
+
+./install_pivariety_pkgs.sh -p libcamera_apps
+
+sudo apt update
+sudo apt upgrade
+
+sudo apt install -y python3-picamera2
+
+
+
+
