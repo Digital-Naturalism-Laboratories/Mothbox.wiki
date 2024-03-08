@@ -7,6 +7,36 @@ Pass: gimmemoths
 you will see a normal pi operating system desktop with a cool moth background. There is one folder on the desktop called "Mothbox" with everything you need inside it. There are scripts and picture storage and logs that get recorded when the mothbox automatically runs the scripts.
 ![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/84df58d6-3092-477c-ada5-8808b75e384d)
 
+## Changing the hostname
+The hostname is the name of the device you are logging into your mothbox remotely with (via ssh or vnc)
+
+for instance it's the part called "mothbox06" when you are logging in via a command like 
+```
+ssh pi@mothbox06.local
+```
+If you are trying to work with multiple devices at the same time though, it can be useful to give them all a unique name
+type
+`sudo raspi-config`
+then go to "System Options" -> "Hostname"
+and you can change it to something else (e.g. mothbox08)
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/34a79a20-01e5-4330-b059-7fc7bdea52aa)
+it will ask you to restart, and when it restarts it will have a new name you need to connect to it with.
+
+## Changing the wifi connection
+This is simple to do on the desktop at the upper right corner you can just click the wifi icon and log in to a new wifi
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/70fe4f3c-0399-47ef-81b9-556591246e5d)
+
+or if you are not using the desktop, and are using the command line, you can  go to
+
+`sudo raspi-config`
+then go to "System Options" -> "Wireless LAN"
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/b4122a87-be1a-4d20-b6d4-fdf7aa0ed140)
+
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0289cf66-f738-4bcf-a214-70246bbc069e)
+
+
 # Turning the Mothbox on and Off
 Because the Pijuice is connected, you cannot simply turn the Pi of the mothbox on and off by just removing power.  Instead, near the charging light on the pijuice, there is a small button. 
 - Press it once to turn ON
