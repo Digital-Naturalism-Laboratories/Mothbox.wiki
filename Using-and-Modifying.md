@@ -55,6 +55,8 @@ if you want to stop cron jobs from running you can disable cron via
 ```
 service cron stop
 ```
+or re-enable via
 ```
 service cron start
 ```
+
