@@ -81,7 +81,12 @@ for instance, here's an example with the mothbox set for a basic nightly agenda 
 Note how all those times are shifted by 5 hours because of the difference in Panama and UTC time zones
 
 # Debugging Cron
-if you want to stop cron jobs from running you can disable cron via 
+if you want to stop cron jobs from running you can disable cron via convenient scripts that start or stop the cron. just double click them and run them!
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/38fe492d-5a5f-4b67-9cd6-e330da707801)
+
+
+you can also use these commands
 ```
 service cron stop
 ```
