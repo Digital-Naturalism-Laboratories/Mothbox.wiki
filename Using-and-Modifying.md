@@ -49,3 +49,12 @@ for instance, here's an example with the mothbox set for a basic nightly agenda 
 ![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/3459c28e-39f6-456b-a124-79f820c5e36c)
 
 Note how all those times are shifted by 5 hours because of the difference in Panama and UTC time zones
+
+# Debugging Cron
+if you want to stop cron jobs from running you can disable cron via 
+```
+service cron stop
+```
+```
+service cron start
+```
