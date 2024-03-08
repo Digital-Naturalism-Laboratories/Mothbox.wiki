@@ -225,5 +225,5 @@ sudo apt upgrade
 sudo apt install -y python3-picamera2
 
 
-
-
+this makes it easier to edit csv files
+`sudo apt install libreoffice-calc`
