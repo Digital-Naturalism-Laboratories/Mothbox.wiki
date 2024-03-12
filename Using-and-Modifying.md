@@ -54,27 +54,11 @@ You can also add a UTC time offset that will automatically convert the values fo
 ## Specify runtime
 You can also specify a "runtime" this is how long the mothbox will run for, attracting insects and photographing them every 2 minutes (eventually we can tweak this parameter too)
 
+This script is called by cron
+`@reboot /usr/bin/python3 /home/pi/Desktop/Mothbox/Scheduler.py`
 
 
-# Modifying Camera Settings (new CSV editor)
-I created a way to simply
-
-
-# Modifying Camera Settings (old manual code)
-You can tweak many of the values of the photos you take like a normal manual camera.
-
-Inside the MOTHBOX folder o the desktop, you will find a script called, "TakePhoto.py"
-If you open this script in an editor, and scoll down, you will find the line that actually sets the camera controls.
-
-`picam2.set_controls({"AnalogueGain": 2.0,"AeEnable": False,"AwbEnable": False,"AwbMode": controls.AwbModeEnum.Tungsten, "ExposureTime": 9000,"LensPosition": 7.6})`
-
-Tweak these values to change things like exposure time, gain, and focus (lensposition)
-![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c745b4ff-5e3e-47ad-93fe-50a0a836e1fb)
-
-Then you can always run these scripts by pressing the big "Run" button in Thonny to test them out!
-
-
-# Modifying Wakeup Times
+# Modifying Schedule and Wakeup Times (Old Manual Way)
 Note: If you cloned and image, and you load it into the pi, it will not start auto-matically waking up because the PiJuice has not yet been initialized. For instance here is what the "Pijuice settings" look like from a freshly cloned image put into a new mothbox. See how the Wakeup alarm has not yet been enabled?
 ![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/9828b7fe-ed40-44a5-8915-85811e7a6784)
 
@@ -112,4 +96,22 @@ or re-enable via
 ```
 service cron start
 ```
+
+
+# Modifying Camera Settings (new CSV editor)
+I created a way to simply
+
+
+# Modifying Camera Settings (old manual code)
+You can tweak many of the values of the photos you take like a normal manual camera.
+
+Inside the MOTHBOX folder o the desktop, you will find a script called, "TakePhoto.py"
+If you open this script in an editor, and scoll down, you will find the line that actually sets the camera controls.
+
+`picam2.set_controls({"AnalogueGain": 2.0,"AeEnable": False,"AwbEnable": False,"AwbMode": controls.AwbModeEnum.Tungsten, "ExposureTime": 9000,"LensPosition": 7.6})`
+
+Tweak these values to change things like exposure time, gain, and focus (lensposition)
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c745b4ff-5e3e-47ad-93fe-50a0a836e1fb)
+
+Then you can always run these scripts by pressing the big "Run" button in Thonny to test them out!
 
