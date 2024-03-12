@@ -42,7 +42,25 @@ Because the Pijuice is connected, you cannot simply turn the Pi of the mothbox o
 - Press it once to turn ON
 - Hold it for more than 20 seconds to turn OFF
 
-# Modifying Camera Settings
+# Modifying the Schedule
+I created a simple way to change the schedule of the mothbox by just using a CSV file
+You just open the "schedule_settings.csv" file
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/8e258aaa-6296-454f-b184-9bb350dbe7f5)
+and you can tweak these numbers. Note that pijuice has a glitch where you cannot specify multiple days per month, you can only do multiple "weekday" entries divided by a semicolon
+
+## UTC time offset
+You can also add a UTC time offset that will automatically convert the values for you for the Pijuice. For instance panama is UTC -5, so you can put -5 as its offset and then just put the hours of the day that you want in the CSV
+
+## Specify runtime
+You can also specify a "runtime" this is how long the mothbox will run for, attracting insects and photographing them every 2 minutes (eventually we can tweak this parameter too)
+
+
+
+# Modifying Camera Settings (new CSV editor)
+I created a way to simply
+
+
+# Modifying Camera Settings (old manual code)
 You can tweak many of the values of the photos you take like a normal manual camera.
 
 Inside the MOTHBOX folder o the desktop, you will find a script called, "TakePhoto.py"
