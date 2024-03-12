@@ -152,6 +152,8 @@ cd python
 sudo python Relay_Module.py
 )
 
+## Schedule Library
+`sudo apt install python3-schedule`
 
 Low Power Things:
 /usr/bin/tvservice -o
