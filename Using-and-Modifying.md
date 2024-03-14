@@ -115,3 +115,9 @@ Tweak these values to change things like exposure time, gain, and focus (lenspos
 
 Then you can always run these scripts by pressing the big "Run" button in Thonny to test them out!
 
+
+# Linux on a Windows Box
+https://sigkillit.com/2022/10/13/install-linux-on-windows-with-wsl/
+
+# Shrink a Rpi Image
+https://sigkillit.com/2022/10/13/shrink-a-raspberry-pi-or-retropie-img-on-windows-with-pishrink/
