@@ -121,3 +121,15 @@ https://sigkillit.com/2022/10/13/install-linux-on-windows-with-wsl/
 
 # Shrink a Rpi Image
 https://sigkillit.com/2022/10/13/shrink-a-raspberry-pi-or-retropie-img-on-windows-with-pishrink/
+
+
+# Pins being used
+the Pijuice uses GPIO 2 and GPIO 3 for the i2c, and GND and 5v. (but it passes those through)
+
+our relay uses GPIO 
+Relay_Ch1 = 26
+Relay_Ch2 = 20
+Relay_Ch3 = 21
+
+for our ARM switch we will use GPIO pin 6 and GND
+and Debug mode as GPIO pin 5 and GND
