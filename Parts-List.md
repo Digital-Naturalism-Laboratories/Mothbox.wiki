@@ -8,6 +8,7 @@ _Parts for creating N- amount of Mothboxes_
 
 
 1. [Dielectric grease](https://www.amazon.com/Mission-Automotive-Dielectric-Silicone-Waterproof/dp/B016E5E59G/)
+2. [ IP68 Waterproof Electrical Junction Box, 3 Way Line Quick Wiring Connector](https://www.amazon.com/gp/product/B0C9ZVS7MN/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 2. [White cotton fine-weave sheet](https://www.amazon.com/Plushy-Comfort-Luxury-Sheets-Egyptian/dp/B07J5HQRKT/?th=1)
 3. 53mm hole saw bit [https://www.amazon.com/dp/B07R5RZNQK?psc=1&ref=ppx_yo2ov_dt_b_product_d53etails](https://www.amazon.com/dp/B07R5RZNQK?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 4. Plastic epoxy
