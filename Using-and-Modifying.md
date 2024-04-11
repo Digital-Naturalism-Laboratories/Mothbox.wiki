@@ -39,6 +39,8 @@ then go to "System Options" -> "Wireless LAN"
 
 # Turning the Mothbox on and Off
 Because the Pijuice is connected, you cannot simply turn the Pi of the mothbox on and off by just removing power.  Instead, near the charging light on the pijuice, there is a small button. 
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/96cbb5c2-5d8a-4629-91ab-7f5d85ea04c2)
+
 - Press it once to turn ON
 - Hold it for more than 20 seconds to turn OFF
 
