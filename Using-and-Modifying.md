@@ -1,3 +1,9 @@
+# Turning the Mothbox on and Off
+Because the Pijuice is connected, you cannot simply turn the Pi of the mothbox on and off by just removing power.  Instead, near the charging light on the pijuice, there is a small button. 
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/96cbb5c2-5d8a-4629-91ab-7f5d85ea04c2)
+
+- Press it once to turn ON
+- Hold it for more than 20 seconds to turn OFF
 
 # Basics
 The current basic mothbox image loads up a Raspberry pi instance. If you are logged into it (via the standard 
@@ -37,12 +43,7 @@ then go to "System Options" -> "Wireless LAN"
 ![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0289cf66-f738-4bcf-a214-70246bbc069e)
 
 
-# Turning the Mothbox on and Off
-Because the Pijuice is connected, you cannot simply turn the Pi of the mothbox on and off by just removing power.  Instead, near the charging light on the pijuice, there is a small button. 
-![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/96cbb5c2-5d8a-4629-91ab-7f5d85ea04c2)
 
-- Press it once to turn ON
-- Hold it for more than 20 seconds to turn OFF
 
 # Modifying the Schedule
 I created a simple way to change the schedule of the mothbox by just using a CSV file
