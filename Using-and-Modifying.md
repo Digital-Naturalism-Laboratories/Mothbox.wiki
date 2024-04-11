@@ -6,9 +6,14 @@ Because the Pijuice is connected, you cannot simply turn the Pi of the mothbox o
 - Hold it for more than 20 seconds to turn OFF
 
 # Basics
-The current basic mothbox image loads up a Raspberry pi instance. If you are logged into it (via the standard 
-User: pi
-Pass: gimmemoths
+The current basic mothbox image loads up a Raspberry pi instance. If you are logged into it (via our standard user and pass)
+`User: pi`
+`Pass: gimmemoths`
+
+You can VNC into the device by going to RealVNC or TigerVNC, and being connected to the same WIFI and logging into
+`mothbox08.local`
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/bbda22d6-92c3-4f77-8667-97b32477064c)
+and inputting the user and password when asked
 
 you will see a normal pi operating system desktop with a cool moth background. There is one folder on the desktop called "Mothbox" with everything you need inside it. There are scripts and picture storage and logs that get recorded when the mothbox automatically runs the scripts.
 ![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/84df58d6-3092-477c-ada5-8808b75e384d)
