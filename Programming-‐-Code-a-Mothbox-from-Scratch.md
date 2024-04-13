@@ -239,14 +239,15 @@ Auto Wakeup
 
 To support low-power mode for wake-up alerts, add the configuration:
 
-sudo -E rpi-eeprom-config --edit
-#Add the following two lines:
-POWER_OFF_ON_HALT=1
-WAKE_ON_GPIO=0
-#You can use the following method to test the function:  
-echo +600 | sudo tee /sys/class/rtc/rtc0/wakealarm
-sudo halt  or  sudo poweroff
-#Will wake up and restart after 10 minutes
+`sudo -E rpi-eeprom-config --edit`
+Add the following two lines:
+`POWER_OFF_ON_HALT=1`
+`WAKE_ON_GPIO=0`
+
+You can use the following method to test the function:  
+`echo +600 | sudo tee /sys/class/rtc/rtc0/wakealarm`
+`sudo halt  or  sudo poweroff`
+`#Will wake up and restart after 10 minutes`
 
 RTC Battery Charging
 
