@@ -234,7 +234,7 @@ sudo apt update
 # RPI 5 Coding
 
 ## make it auto wakeup
-
+(from https://www.waveshare.com/wiki/Raspberry_Pi_5)
 Auto Wakeup
 
 To support low-power mode for wake-up alerts, add the configuration:
@@ -259,3 +259,11 @@ dtparam=rtc_bbat_vchg=3000000
 
 
 ## Take Photos
+with OWLSIGHT
+https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/64MP-OV64A40/
+
+
+Fix GPIO for pi5
+https://forums.raspberrypi.com/viewtopic.php?p=2160578#p2160578
+`sudo apt remove python3-rpi.gpio`
+`sudo apt install python3-rpi-lgpio #this is the format change from pip3 install...`
