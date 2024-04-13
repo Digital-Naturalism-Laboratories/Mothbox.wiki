@@ -222,10 +222,40 @@ sudo chmod +x install_pivariety_pkgs.sh
 ./install_pivariety_pkgs.sh -p libcamera_apps
 
 sudo apt update
-sudo apt upgrade
+ sudo apt upgrade
 
-sudo apt install -y python3-picamera2
+ sudo apt install -y python3-picamera2
 
 
-this makes it easier to edit csv files
-`sudo apt install libreoffice-calc`
+ this makes it easier to edit csv files
+ `sudo apt install libreoffice-calc`
+
+
+# RPI 5 Coding
+
+## make it auto wakeup
+
+Auto Wakeup
+
+To support low-power mode for wake-up alerts, add the configuration:
+
+sudo -E rpi-eeprom-config --edit
+#Add the following two lines:
+POWER_OFF_ON_HALT=1
+WAKE_ON_GPIO=0
+#You can use the following method to test the function:  
+echo +600 | sudo tee /sys/class/rtc/rtc0/wakealarm
+sudo halt  or  sudo poweroff
+#Will wake up and restart after 10 minutes
+
+RTC Battery Charging
+
+Note: Please check whether your RTC battery supports charging and the maximum input voltage before adding the following commands.
+
+sudo nano /boot/firmware/config.txt
+#Add
+dtparam=rtc_bbat_vchg=3000000
+#3000000 indicates the maximum voltage, charging to 3V will disable charging, and the voltage lower than 3V will start to trickle charging
+
+
+## Take Photos
