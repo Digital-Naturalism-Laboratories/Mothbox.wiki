@@ -263,8 +263,15 @@ dtparam=rtc_bbat_vchg=3000000
 with OWLSIGHT
 https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/64MP-OV64A40/
 
+`sudo nano /boot/firmware/config.txt `
+`#Find the line: [all], add the following item under it:`
+`dtoverlay=ov64a40,cam0,link-frequency=456000000`
+`camera_auto_detect=0`
+`#Save and reboot.`
 
-Fix GPIO for pi5
+
+
+## Fix GPIO for pi5
 https://forums.raspberrypi.com/viewtopic.php?p=2160578#p2160578
 `sudo apt remove python3-rpi.gpio`
 `sudo apt install python3-rpi-lgpio #this is the format change from pip3 install...`
