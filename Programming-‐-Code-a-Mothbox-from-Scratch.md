@@ -278,7 +278,7 @@ https://forums.raspberrypi.com/viewtopic.php?p=2160578#p2160578
 
 
 
-#Making the mothbox its own wifi
+# Making the mothbox its own wifi
 from https://www.raspberryconnect.com/projects/65-raspberrypi-hotspot-accesspoints/203-automated-switching-accesspoint-wifi-network
 
 download
