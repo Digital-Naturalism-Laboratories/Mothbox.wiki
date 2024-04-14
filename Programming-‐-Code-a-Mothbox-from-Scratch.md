@@ -308,3 +308,29 @@ sudo accesspopup
 
 alternately use option 4 "Live Switch..." on this installer script.
 
+## to connect to the wifi hotspot
+
+just vnc to
+mothbox08
+
+the default IP address is
+`ssh pi@192.168.50.5`
+or vnc to
+
+192.168.50.5
+
+
+## To add new Wifi to the pi
+
+
+cd AccessPopup
+Run the Installer script
+sudo ./installconfig.sh
+
+choose OPTION 5 and you can add a new wifi
+
+## To start up the hotspot manually
+`sudo accesspopup -a`
+
+to stop the hotspot
+`sudo accesspopup`
