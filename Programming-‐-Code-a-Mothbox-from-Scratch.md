@@ -275,3 +275,36 @@ https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/64MP-OV64A40/
 https://forums.raspberrypi.com/viewtopic.php?p=2160578#p2160578
 `sudo apt remove python3-rpi.gpio`
 `sudo apt install python3-rpi-lgpio #this is the format change from pip3 install...`
+
+
+
+#Making the mothbox its own wifi
+from https://www.raspberryconnect.com/projects/65-raspberrypi-hotspot-accesspoints/203-automated-switching-accesspoint-wifi-network
+
+download
+curl "https://www.raspberryconnect.com/images/scripts/AccessPopup.tar.gz" -o AccessPopup.tar.gz
+
+unarchive with
+tar -xvf ./AccessPopup.tar.gz
+change to the AccessPopup folder
+cd AccessPopup
+Run the Installer script
+sudo ./installconfig.sh
+
+The menu options below will be presented. Use option 1 to install the AccessPopup scripts.
+This will automatically start monitoring the wifi connection every 2 minutes. It will also check the wifi at startup and then at every 2 minute intervals.
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/19c3634d-27ad-4be7-b759-41f9e4c235f7)
+
+mothboxwifi
+gimmemoths
+
+Sometimes it is useful to be able to use the AccessPoint even though the Pi is in range of a known WiFi network.
+This can be done by opening a terminal window and entering the command:
+sudo accesspopup -a
+
+to go back to normal use, just run the script without the -a argument.
+sudo accesspopup
+
+alternately use option 4 "Live Switch..." on this installer script.
+
