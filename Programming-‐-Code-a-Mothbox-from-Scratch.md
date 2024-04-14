@@ -313,11 +313,12 @@ alternately use option 4 "Live Switch..." on this installer script.
 just vnc to
 mothbox08
 
-the default IP address is
+or if that is being weird for some reason, go to the default ip address
+the default IP address is 192.168.50.5
 `ssh pi@192.168.50.5`
 or vnc to
 
-192.168.50.5
+`192.168.50.5`
 
 
 ## To add new Wifi to the pi
