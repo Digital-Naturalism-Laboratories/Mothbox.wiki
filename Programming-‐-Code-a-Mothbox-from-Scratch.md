@@ -264,12 +264,26 @@ with OWLSIGHT
 https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/64MP-OV64A40/
 
 `sudo nano /boot/firmware/config.txt `
-`#Find the line: [all], add the following item under it:`
+
+#Find the line: [all], add the following item under it:
 `dtoverlay=ov64a40,cam0,link-frequency=456000000`
-`camera_auto_detect=0`
-`#Save and reboot.`
+(If you have a second camera you can also add it by adding a second line like this:
 
+```
+dtoverlay=ov64a40,cam1,link-frequency=456000000
+#camera_auto_detect=0 #I haven't needed this line
+#Save and reboot.
+```
+```
+`for testing: `
+`libcamera-still --list-cameras `
+`libcamera-still --camera 0 `
+`libcamera-still --camera 1 `
 
+`for capture: `
+`libcamera-jpeg --camera 0 --width 9152 --height 6944 -o test0.jpg -n -t 1`
+`libcamera-jpeg --camera 1 --width 9152 --height 6944 -o test1.jpg -n -t 1`
+```
 
 ## Fix GPIO for pi5
 https://forums.raspberrypi.com/viewtopic.php?p=2160578#p2160578
