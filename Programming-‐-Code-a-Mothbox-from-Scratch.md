@@ -349,3 +349,6 @@ choose OPTION 5 and you can add a new wifi
 
 to stop the hotspot
 `sudo accesspopup`
+
+## Add crontab library
+`sudo apt install python3-crontab`
