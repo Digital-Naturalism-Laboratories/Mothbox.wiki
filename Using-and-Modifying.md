@@ -8,10 +8,13 @@ Because the Pijuice is connected, you cannot simply turn the Pi of the mothbox o
 # Basics
 The current basic mothbox image loads up a Raspberry pi instance. If you are logged into it (via our standard user and pass)
 `User: pi`
-`Pass: gimmemoths`
+`Pass: luna`
 
 You can VNC into the device by going to RealVNC or TigerVNC, and being connected to the same WIFI and logging into
-`mothbox08.local`
+`mothbox.local`
+or oftentimes just
+`mothbox`
+works
 ![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/bbda22d6-92c3-4f77-8667-97b32477064c)
 and inputting the user and password when asked
 
