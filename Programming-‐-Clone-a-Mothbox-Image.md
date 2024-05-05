@@ -1,3 +1,13 @@
+# Copy Our Latest Image
+
+download our latest Image for your [raspberry pi here](https://drive.google.com/drive/folders/1o3aGB1MZUrNxRoGycFVw_ofUQehrjuqF?usp=sharing):
+
+Download that .img file
+
+and then use [win 32 disk imager](https://sourceforge.net/projects/win32diskimager/) to put the image on a fresh SD card
+
+
+# Make your own Image
 Use Win32disk imager to create a img file of your raspberry pi image
 
 use pishrink to shrink the file
