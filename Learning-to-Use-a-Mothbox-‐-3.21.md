@@ -13,8 +13,12 @@ The mothbox has two main states:
 When the Mothbox is not in use we put it in a "Off" mode so that it doesn't use all its battery when we don't want.
 
 In "Off" mode, there will be a wire that connects the pins in the top row that are 3 and 4 spaces from the right.
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/027ee3a5-ac9b-4ae3-aac0-1c87ad6ddbed)
+
 
 In "Armed" mode, the Mothbox will be ready to run its schedule. To put the Mothbox into "Armed" mode you just need to unplug at least one side of the wire.
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/84e69d60-0845-4672-b51f-135b44d25250)
+
 
 _**Note: It is important that there is not a wire connecting those two pins before you deploy the mothbox, or it will not run!**_
 
@@ -58,4 +62,32 @@ or you can fill out the forms directly online here:
 You should write down as many details as you can on your sheet right when your FIRST SET UP the Mothbox.
 Then AFTER YOU COLLECT your mothbox you should add any additional notes
 
+## Collecting Photos
+
+### Getting the Photos out of the Mothbox
+The mothbox will save its photos to the USB Disk that is plugged into it. 
+To get the photos, open the mothbox, and gently unplug the USB stick.
+
+### Uploading the Photos to Our Online Space
+Now we need to upload these photos to our online drive in order to process them.
+
+We are currently keeping our Mothbox Data here:
+
+[Mothbox Data Storage](https://drive.google.com/drive/folders/1M2GyCb7MS8cQ9kXmzxh7TNzs30UyYw63?usp=sharing)
+
+1. Create a folder for your specific mothbox (if one doesn't already exist)
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/e7185962-32f0-477c-b0b2-99aaad5c716f)
+
+2. Open the folder and create another folder for the date of the night that the pictures were taken
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/153272c7-d913-4b35-982f-b6ec70884de1)
+
+3.  Copy all your photos from that night into this folder
+
+After you have ensured that all these files are successfully uploaded, then you can erase this USB disk and put it back in the Mothbox
+
+## Charging the Mothbox
+
+The Mothboxes have an external power cable
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/029ce9a5-4052-4091-8082-616b657b0cd3)
 
