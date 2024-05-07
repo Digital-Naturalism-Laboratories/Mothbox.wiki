@@ -71,4 +71,30 @@ Sometimes the edge of this hole can be a little rough and have extra plastic sti
 ![1000056768](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/f639be74-f53a-4c5e-8343-e4a002607c26)
 
 
+## Epoxy the Lens adapter into place
 
+Mix together some 2-part epoxy on a piece of cardboard with a Popsicle stick. 
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/c548f3d7-8364-433b-a754-d4bed926d0a6)
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/0175facb-cdba-4ee9-8838-f21916fd32b3)
+
+Put a little bit of epoxy onto the rim of the hole you just cut. Add the lens adapter. Use a thin stick to slide around the edge and make sure the epoxy is in all the seam between the lens connector and box. 
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/d514cd91-b483-4623-8d43-eb94629c5a4c)
+
+Then you can use a larger popsicle stick to smooth out the border of the epoxy and have a nice thick seam connecting them.
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/daba2d98-1fa5-456a-b6e4-458a580bc2f9)
+
+Use a towel to clean up any epoxy that may have spilled on the inside of the lens adapter.
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/f1b6f4db-dd49-47d1-bdb3-7914dc7c4b46)
+
+
+Once it is in place, and the epoxy is nice and smooth and thick, let it sit aside for several hours to cure.
+
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/567413aa-e9a1-4b09-ab03-cdb47dcf6dfd)
+
+
+![PXL_20240114_200004987](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/1cac398f-b5e9-40b9-884e-d221d03a2a30)
+
+
+After the epoxy has dried, sometimes you may notice some white smudges inside your mothbox. These are from the fumes of some glues attaching to oils left from your fingers. This is actually how people do fingerprinting sometimes! You can just wipe it off with a clean, damp cloth
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/203ba16e-c704-4216-b1ff-720d673cf75f)
