@@ -94,7 +94,14 @@ After you have ensured that all these files are successfully uploaded, then you 
 
 ## Charging the Mothbox
 
-The Mothboxes have an external power cable
+The Mothboxes have an external power cable. You can connect these to a charger.
 
 ![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/029ce9a5-4052-4091-8082-616b657b0cd3)
+
+The batteries for the Mothboxes are a bit special. They have a light that is ON THE CHARGER that lets you know if it is charging.
+
+* The light on the charger will turn RED when it is charging
+* The light on the charger will turn GREEN when it is finished charging
+
+The mothboxes also have set of 4 green lights on them. These lights are NOT reliable. When they have 4 green bars, the lights could be 50% charged or 100% charged. **The only way to make sure they are 100% charged is by plugging it into the charger.**
 
