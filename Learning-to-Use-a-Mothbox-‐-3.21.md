@@ -105,3 +105,59 @@ The batteries for the Mothboxes are a bit special. They have a light that is ON 
 
 The mothboxes also have set of 4 green lights on them. These lights are NOT reliable. When they have 4 green bars, the lights could be 50% charged or 100% charged. **The only way to make sure they are 100% charged is by plugging it into the charger.**
 
+Each Mothbox battery takes about 6 hours to charge fully.
+
+# More Advanced
+
+## Inspecting a Mothbox BEFORE deploying
+Deploying a Mothbox
+
+    Disconnect from charger (if connected)
+    Make sure USB stick is plugged in to blue USB ports on the Raspberry Pi
+    Visually inspect the pi juice battery is in place
+    Make sure the "OFF" wires are disconnected so that the Mothbox is armed.
+    Close the box, and latch the lid closed
+    Make sure the camera chassis is not tilted too far
+    Make sure UV light switches are on and plugged in/ connected
+
+Before the Mothbox automatically starts, It will likely be in standby mode. It will probably be flashing green and blue or showing blue from one single LED. If the LED is red, that means there is probably a problem with the pi juice battery.
+
+Set the Mothbox up in an area in the configuration that works for you:
+
+    Tied to a tree
+    Mounted on a tripod
+    Mounted on a table
+    Suspended on ropes
+
+Make sure that the Mothbox is not in a precarious situation where it might face danger from:
+
+    High winds
+    Human or animal traffic
+    Potential of theft
+
+And do your best to mitigate these dangers.
+
+## Inpsecting a Mothbox AFTER it has run
+
+When you recover the mothbox during the day first you can do a visual inspection:
+
+    Is there any moisture inside
+    Any physical damage
+    Anything obscuring the camera lens
+
+If the box smells burned or there's water inside, or the lens is steamed up or obstructed, note that
+
+Then When you bring it to a place with a laptop You can do a software inspection:
+Usb files
+
+Look at USB stick files. Are there photos from the previous night? Are there photos from 7:30-8:30, 10:30-11:30, 1:30-2:30, 4:30-5:30? Are any of those intervals missing?
+
+Copy photo files to Google drive, delete them from the stick, and put the USB stick back in the moth box
+Changing mothbox settings
+
+can change the times it photographs with the schedule setting file on the USB stick. Edit using the notepad program.
+
+If not making any changes, file name should read "no_schedule_settings". If making a change to the schedule, change file name to "schedule_settings"
+
+
+Inspecting While a Mothbox is Running
