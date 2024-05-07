@@ -56,6 +56,8 @@ The Deployment sheets are available for printing here:
 
 [Mothbox Sheet - English](https://docs.google.com/document/d/1SwtdI_GMpgppiXMCZXmaISu_eI6gJFzdm-aJBgO5GPM/edit?usp=sharing)
 
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/93464438-e067-4036-994f-807dba8e081c)
+
 or you can fill out the forms directly online here:
 [Mothbox Sheet - Online Form](https://docs.google.com/forms/d/e/1FAIpQLSdgCwPrF7kEagmb3gvLT0CNaEj_S5SUKgE84Er7Go7YfueTxg/viewform?usp=sf_link)
 
@@ -66,7 +68,12 @@ Then AFTER YOU COLLECT your mothbox you should add any additional notes
 
 ### Getting the Photos out of the Mothbox
 The mothbox will save its photos to the USB Disk that is plugged into it. 
-To get the photos, open the mothbox, and gently unplug the USB stick.
+To get the photos, open the mothbox. It is often helpful to first tilt the Mothbox forward so it is facing down (so the inside parts don't fall out)
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/735b8204-c455-4203-8681-e842a311c0db)
+
+then gently unplug the USB stick.
+![image](https://github.com/Digital-Naturalism-Laboratories/Mothbox/assets/742627/40bd017d-321f-4905-bdc4-66834aa5ff4f)
+
 
 ### Uploading the Photos to Our Online Space
 Now we need to upload these photos to our online drive in order to process them.
